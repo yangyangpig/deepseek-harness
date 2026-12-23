@@ -1,0 +1,27 @@
+# isolate gives each group its own labCounter. The two readers do not share state.
+- id: group-a
+  name: '@deepseek-ai/cordis-plugin-group'
+  group: true
+  isolate:
+    labCounter: true
+  config:
+    - id: counter-a
+      name: './lab-counter.ts'
+      config:
+        prefix: A
+        initialValue: 100
+    - id: reader-a
+      name: './group-reader.ts'
+- id: group-b
+  name: '@deepseek-ai/cordis-plugin-group'
+  group: true
+  isolate:
+    labCounter: true
+  config:
+    - id: counter-b
+      name: './lab-counter.ts'
+      config:
+        prefix: B
+        initialValue: 200
+    - id: reader-b
+      name: './group-reader.ts'

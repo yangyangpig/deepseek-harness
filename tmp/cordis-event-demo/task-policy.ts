@@ -8,6 +8,7 @@ export function apply(ctx: Context) {
   ctx.on('daily-task/check', (title) => {
     if (!title.trim()) return 'empty title'
   })
+  // 当第一个on监听器返回值不为空时，后续的on监听器都不会被执行，这个是bail模式
   ctx.on('daily-task/check', (title) => {
     if (title.includes('rm -rf')) return 'forbidden command'
   })

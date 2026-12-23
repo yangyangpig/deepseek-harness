@@ -33,3 +33,7 @@ node --import tsx ../../vendor/cordis/bin.js
 | （示例编排，非文档知识点） | `demo-gate.ts` 只负责让控制台按章节顺序打印 |
 
 `turn/*`、`tool/call` 这类是会话日志事件，不是 Cordis 事件；要观察它们应监听 `session/event`。本示例只演示 Cordis 事件。
+
+# 启动测试命令
+
+node --import tsx ../../vendor/cordis/bin.js

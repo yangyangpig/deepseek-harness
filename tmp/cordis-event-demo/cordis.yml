@@ -25,7 +25,7 @@
       config:
         desk: A
     - id: plugin-a
-      name: './isolate-consumer.ts'
+      name: './isolate-consumer.ts' # 隔离消费者，这里引入的就是同名dailyTask的a实例
       config:
         who: plugin-a
 
@@ -40,7 +40,7 @@
       config:
         desk: B
     - id: plugin-b
-      name: './isolate-consumer.ts'
+      name: './isolate-consumer.ts' # 隔离消费者，这里引入的就是同名dailyTask的b实例
       config:
         who: plugin-b
 

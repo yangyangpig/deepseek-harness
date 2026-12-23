@@ -1,0 +1,9 @@
+{
+  "name": "cordis-services-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --import tsx ../../vendor/cordis/bin.js",
+    "check": "node --import tsx check.ts"
+  }
+}

@@ -1,0 +1,13 @@
+# Same as the default tree, plus the optional labNotes provider.
+- id: consumer
+  name: './consumer.ts'
+- id: lab-greeter
+  name: './lab-greeter.ts'
+- id: lab-counter
+  name: './lab-counter.ts'
+- id: lab-metrics
+  name: './lab-metrics.ts'
+- id: lab-notes
+  name: './lab-notes.ts'
+- id: optional-probe
+  name: './optional-probe.ts'

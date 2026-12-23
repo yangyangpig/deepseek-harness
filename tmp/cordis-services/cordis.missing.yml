@@ -1,0 +1,9 @@
+# labGreeter has no provider. consumer stays PENDING and prints nothing.
+- id: consumer
+  name: './consumer.ts'
+- id: lab-counter
+  name: './lab-counter.ts'
+- id: lab-metrics
+  name: './lab-metrics.ts'
+- id: diagnose
+  name: './diagnose.ts'

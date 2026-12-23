@@ -1,0 +1,7 @@
+- insert:
+    - id: hello
+      name: './hello.ts'
+    - id: my-cap-local
+      name: './my-cat-local.ts'
+    - id: tool-my-cap
+      name: './my-cat-tool.ts'

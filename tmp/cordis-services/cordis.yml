@@ -1,0 +1,15 @@
+# Default composition for section 2.1.
+# Consumer is listed before its providers: load order follows inject, not YAML order.
+- id: consumer
+  name: './consumer.ts'
+- id: optional-probe
+  name: './optional-probe.ts'
+- id: lab-greeter
+  name: './lab-greeter.ts'
+- id: lab-counter
+  name: './lab-counter.ts'
+  config:
+    prefix: lab
+    initialValue: 10
+- id: lab-metrics
+  name: './lab-metrics.ts'
