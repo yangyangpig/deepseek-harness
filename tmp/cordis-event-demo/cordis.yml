@@ -1,0 +1,50 @@
+# Load order does not decide start order: inject waits for required services.
+- id: workflow
+  name: './task-workflow.ts'
+- id: policy
+  name: './task-policy.ts'
+- id: optional-audit
+  name: './optional-audit.ts'
+- id: daily-tasks
+  name: './daily-tasks.ts'
+  config:
+    desk: global
+- id: audit
+  name: './audit.ts'
+- id: demo-gate
+  name: './demo-gate.ts'
+
+- id: group-a
+  name: '@deepseek-ai/cordis-plugin-group'
+  group: true
+  isolate:
+    dailyTasks: true
+  config:
+    - id: daily-tasks-a
+      name: './daily-tasks.ts'
+      config:
+        desk: A
+    - id: plugin-a
+      name: './isolate-consumer.ts'
+      config:
+        who: plugin-a
+
+- id: group-b
+  name: '@deepseek-ai/cordis-plugin-group'
+  group: true
+  isolate:
+    dailyTasks: true
+  config:
+    - id: daily-tasks-b
+      name: './daily-tasks.ts'
+      config:
+        desk: B
+    - id: plugin-b
+      name: './isolate-consumer.ts'
+      config:
+        who: plugin-b
+
+- id: reload-watcher
+  name: './reload-watcher.ts'
+- id: reload-driver
+  name: './reload-driver.ts'

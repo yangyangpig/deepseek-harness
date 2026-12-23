@@ -1,0 +1,9 @@
+- name: './hello.ts'
+
+- name: './config-demo.ts'
+  config:
+    greeting: 'Hello'
+    targets:
+      - 'Flutter'
+      - 'Figma'
+    maxRetries: 3

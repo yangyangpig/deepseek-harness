@@ -1,0 +1,7 @@
+- insert:
+    - id: greet
+      name: './greet-tool.ts'
+    - id: logger
+      name: './tool-logger.ts'
+    - id: my-plugin
+      name: './my-plugin.ts'
