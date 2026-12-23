@@ -1,7 +1,4 @@
+# Local overlay used with `pnpm dsh web --patch`. Prefer run-demo.ts for a keyless walkthrough.
 - insert:
     - id: greet
-      name: '/Users/liufuhong/github/deepseek-harness/tmp/cordis-tool-demon/greet-tool.ts'
-    - id: logger
-      name: '/Users/liufuhong/github/deepseek-harness/tmp/cordis-tool-demon/tool-logger.ts'
-    - id: my-plugin
-      name: '/Users/liufuhong/github/deepseek-harness/tmp/cordis-tool-demon/my-plugin.ts'
+      name: './greet-tool.ts'

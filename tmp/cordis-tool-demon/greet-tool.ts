@@ -7,7 +7,7 @@ export const inject = ['tools']
 export function apply(ctx: Context) {
   ctx.tools.register(defineTool({
     name: 'greet',
-    description: 'Greet the user',
+    description: 'Greet someone by name.',
     parameters: {
       name: { type: 'string', required: true, description: 'The name to greet' },
     },
@@ -18,6 +18,19 @@ export function apply(ctx: Context) {
     async execute(args) {
       return `Hello, ${args.name}!`
     },
+    projectContent(_exec, result) {
+      if (result.isError) return undefined
+      return [...result.content, { type: 'text', text: ' [projected]' }]
+    },
+    finalizeContent(_exec, result) {
+      if (result.isError) return undefined
+      return result.content
+    },
+    presentCall(args) {
+      return { card: 'generic', title: `Greet ${args.name}`, kind: 'other', rawInput: args.name }
+    },
+    presentResult(_args, result) {
+      return { card: 'generic', title: 'Greeting', content: result.content }
+    },
   }))
-  console.log('greet-tool started')
 }

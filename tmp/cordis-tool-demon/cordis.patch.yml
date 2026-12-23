@@ -1,7 +1,23 @@
 - insert:
+    - id: demo-jobs
+      name: '@deepseek-ai/dsh-jobs-local'
+    - id: demo-tool-jobs
+      name: '@deepseek-ai/dsh-tool-jobs'
     - id: greet
       name: './greet-tool.ts'
-    - id: logger
-      name: './tool-logger.ts'
-    - id: my-plugin
-      name: './my-plugin.ts'
+    - id: schema
+      name: './schema-tool.ts'
+    - id: notes
+      name: './note-tools.ts'
+    - id: terminal-web
+      name: './terminal-web-tools.ts'
+    - id: errors
+      name: './error-tools.ts'
+    - id: background
+      name: './background-tool.ts'
+      config:
+        enableRunInBackground: true
+    - id: notify
+      name: './notify-tool.ts'
+    - id: pipeline
+      name: './pipeline-hooks.ts'

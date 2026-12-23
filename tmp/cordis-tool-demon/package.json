@@ -1,19 +1,19 @@
 {
-    "name": "dsh-cordis-tool-demon",
-    "version": "0.1.0",
-    "private": true,
-    "type": "module",
-    "files": ["*.ts", "cordis.patch.yml"],
-    "engines": { "dsh": "0.2.2-rc.5" },
-    "peerDependencies": {
-      "@deepseek-ai/cordis": "~4.1.0",
-      "@deepseek-ai/dsh-tools": "0.2.2-rc.5"
-    },
-    "devDependencies": {
-      "@deepseek-ai/cordis": "~4.1.0",
-      "@deepseek-ai/dsh-tools": "0.2.2-rc.5"
-    },
-    "dsh": {
-      "bundle": { "patch": "./cordis.patch.yml" }
-    }
+  "name": "dsh-cordis-tool-demon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "files": ["*.ts", "cordis.patch.yml"],
+  "engines": { "dsh": "0.2.2-rc.5" },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.1.0",
+    "@deepseek-ai/dsh-tools": "0.2.2-rc.5"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "~4.1.0",
+    "@deepseek-ai/dsh-tools": "0.2.2-rc.5"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
   }
+}
